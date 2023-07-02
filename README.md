@@ -1,4 +1,4 @@
-![alt text](Assets\GitHub_profile.gif)
+![Github Profile GIF](./Assets/GitHub_profile.gif)
 <h1 align="center">Hi 👋, I'm Aswanth Jabba</h1>
 
 Welcome to my GitHub profile! I'm Aswanth Jabba, Technical Lead at HCL Software with a keen interest in web development and the exciting world of Web3.
