@@ -12,12 +12,12 @@ Welcome to my GitHub profile! I'm Aswanth Jabba, Technical Lead at HCL Software 
 
 Throughout my career, I have had the opportunity to gain valuable experiences in different roles. Here are some highlights:
 
-- **Technical Lead at HCL Software | BigFix Innovation Team**    <img src="https://c.tenor.com/SOVMSXmWB1kAAAAi/tony-star-jumping.gif" width="40">
+- **Technical Lead at HCL Software | BigFix Innovation Team**    <img src="https://user-images.githubusercontent.com/74038190/216658117-5a5c9ab7-7319-4ffa-9e64-79d6bf0fb8d1.gif" width="50">
   - Currently working at HCL Software as Technical Lead.
   - Contribute knowledge and expertise to the BigFix Innovation Team.
   - Actively participate in projects that foster innovation and drive the team towards success.
 
-- **Data Analyst Intern at HCL Software** <img alt="GIF" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="40" />
+- **Data Analyst Intern at HCL Software** <img alt="GIF" src="https://user-images.githubusercontent.com/74038190/216656949-4d98aa51-a60a-4dd1-b531-1b5745e18002.gif" width="40" />
   - Gain insights into data visualization and analysis.
   - Create impactful dashboards for the Development Team and Management Team using Elasticsearch and Kibana.
 
