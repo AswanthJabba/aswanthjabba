@@ -13,7 +13,7 @@ Welcome to my GitHub profile! I'm Aswanth Jabba, Technical Lead at HCL Software 
 Throughout my career, I have had the opportunity to gain valuable experiences in different roles. Here are some highlights:
 
 - **Technical Lead at HCL Software | BigFix Innovation Team**    <img src="https://user-images.githubusercontent.com/74038190/216658117-5a5c9ab7-7319-4ffa-9e64-79d6bf0fb8d1.gif" width="50">
-  - Currently working at HCL Software as Technical Lead.
+  - Currently working at HCL Software as Python Developer.
   - Contribute knowledge and expertise to the BigFix Innovation Team.
   - Actively participate in projects that foster innovation and drive the team towards success.
 
