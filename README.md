@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/aswanthjabba"><img src="https://img.shields.io/badge/LINKEDIN-aswanthjabba-00F0FF?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=060A16" alt="LinkedIn" /></a>
-<a href="mailto:jabbaaswanth@gmail.com"><img src="https://img.shields.io/badge/EMAIL-jabbaaswanth@gmail.com-FF2BD6?style=for-the-badge&logo=gmail&logoColor=FF2BD6&labelColor=060A16" alt="Email" /></a>
-<img src="https://img.shields.io/badge/BASE-Hyderabad,_IN-8CFF59?style=for-the-badge&logo=googlemaps&logoColor=8CFF59&labelColor=060A16" alt="Hyderabad, India" />
+<a href="https://www.linkedin.com/in/aswanthjabba"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:jabbaaswanth@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
+<img src="./assets/badges/base.svg" alt="Hyderabad, India" />
 <img src="https://komarev.com/ghpvc/?username=aswanthjabba&label=PROFILE%20VIEWS&color=00ADD8&style=for-the-badge&abbreviated=true" alt="Profile views" />
 
 </div>
@@ -43,25 +43,25 @@
 <div align="center">
 
 <sub><code>// CORE LANGUAGES</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=go,py,js,c&theme=dark&perline=10" alt="Go, Python, JavaScript, C" />
+<img src="./assets/badges/icons-languages.svg" alt="Go, Python, JavaScript, C" />
 
 <sub><code>// BACKEND · CLOUD · DATA</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=docker,gcp,mysql,elasticsearch,linux,redhat&theme=dark&perline=10" alt="Docker, GCP, MySQL, Elasticsearch, Linux, Red Hat" />
+<img src="./assets/badges/icons-backend.svg" alt="Docker, GCP, MySQL, Elasticsearch, Linux, Red Hat" />
 
 <sub><code>// TOOLING</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vscode&theme=dark&perline=10" alt="Git, GitHub, GitHub Actions, Postman, VS Code" />
+<img src="./assets/badges/icons-tooling.svg" alt="Git, GitHub, GitHub Actions, Postman, VS Code" />
 
 <sub><code>// CREATIVE LAB</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=ps,pr,ae,au,blender,figma&theme=dark&perline=10" alt="Photoshop, Premiere Pro, After Effects, Audition, Blender, Figma" />
+<img src="./assets/badges/icons-creative.svg" alt="Photoshop, Premiere Pro, After Effects, Audition, Blender, Figma" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/TEMPORAL-workflows-00F0FF?style=flat-square&labelColor=060A16" />
-<img src="https://img.shields.io/badge/SCAP-1.3-FF2BD6?style=flat-square&labelColor=060A16" />
-<img src="https://img.shields.io/badge/CISA-KEV-FF2BD6?style=flat-square&labelColor=060A16" />
-<img src="https://img.shields.io/badge/KIBANA-Vega--Lite-00F0FF?style=flat-square&labelColor=060A16" />
-<img src="https://img.shields.io/badge/OpenMPI-CUDA-8CFF59?style=flat-square&labelColor=060A16" />
-<img src="https://img.shields.io/badge/AGILE-SAFe-8CFF59?style=flat-square&labelColor=060A16" />
+<img src="./assets/badges/temporal.svg" alt="Temporal workflows" />
+<img src="./assets/badges/scap.svg" alt="SCAP 1.3" />
+<img src="./assets/badges/cisa.svg" alt="CISA KEV" />
+<img src="./assets/badges/kibana.svg" alt="Kibana Vega-Lite" />
+<img src="./assets/badges/openmpi.svg" alt="OpenMPI, CUDA" />
+<img src="./assets/badges/agile.svg" alt="Agile SAFe" />
 
 </div>
 
@@ -94,8 +94,8 @@
 
 Always happy to talk **Go, distributed workflows, security compliance** — or a good edit.
 
-<a href="https://www.linkedin.com/in/aswanthjabba"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-060A16?style=for-the-badge&logo=linkedin&logoColor=00F0FF" alt="Connect on LinkedIn" /></a>
-<a href="mailto:jabbaaswanth@gmail.com"><img src="https://img.shields.io/badge/SEND_A_TRANSMISSION-060A16?style=for-the-badge&logo=gmail&logoColor=FF2BD6" alt="Email me" /></a>
+<a href="https://www.linkedin.com/in/aswanthjabba"><img src="./assets/badges/connect-linkedin.svg" alt="Connect on LinkedIn" /></a>
+<a href="mailto:jabbaaswanth@gmail.com"><img src="./assets/badges/send-email.svg" alt="Email me" /></a>
 
 <br/><br/>
 
