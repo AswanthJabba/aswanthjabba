@@ -7,7 +7,6 @@
 <a href="https://www.linkedin.com/in/aswanthjabba"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
 <a href="mailto:jabbaaswanth@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
 <img src="./assets/badges/base.svg" alt="Hyderabad, India" />
-<img src="https://komarev.com/ghpvc/?username=aswanthjabba&label=PROFILE%20VIEWS&color=00ADD8&style=for-the-badge&abbreviated=true" alt="Profile views" />
 
 </div>
 
